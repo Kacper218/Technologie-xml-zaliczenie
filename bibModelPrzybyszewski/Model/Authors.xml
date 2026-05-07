@@ -1,0 +1,7 @@
+﻿<Autorzy>
+	<Autor id="1" nazwisko="Prus" imię="Bolesław" rokUr="1847"/>
+	<Autor id="2" nazwisko="Mickiewicz" imię="Adam" rokUr="1798"/>
+	<Autor id="3" nazwisko="Słowacki" imię="Juliusz" rokUr="1809"/>
+	<Autor id="4" nazwisko="Sienkiewicz" imię="Henryk" rokUr="1846"/>
+	<Autor id="5" nazwisko="Przybyszewski" imię="Kacper" rokUr="2000"/>
+</Autorzy>

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "bibKliPrzybyszewski (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "bibKliPrzybyszewski (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
